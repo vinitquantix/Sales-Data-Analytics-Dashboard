@@ -191,7 +191,7 @@ I am a B.Tech CSE (AI & ML) student building practical projects in data analytic
 - **Email:** vinitrajput4143@gmail.com
 - **Instagram:** https://www.instagram.com/b_4__badsaah
 - **Facebook:** https://www.facebook.com/share/154ELeqoKiK/
-- **X (Twitter):** Add profile link when available.
+- **X (Twitter):** https://x.com/VinitRaajput/
 
 ---
 
